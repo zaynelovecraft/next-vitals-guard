@@ -1,7 +1,7 @@
 {
   "name": "next-vitals-guard",
   "version": "1.0.0",
-  "description": "Zero-dependency Next.js App Router bundle & Core Web Vitals budget gate \u2014 catches client chunk bloat before it tanks your Lighthouse score",
+  "description": "Zero-dependency Next.js App Router bundle & Core Web Vitals budget gate — catches client chunk bloat before it tanks your Lighthouse score",
   "type": "module",
   "bin": {
     "next-vitals-guard": "./src/cli.mjs"
@@ -19,5 +19,16 @@
     "ci"
   ],
   "author": "Zayne Lovecraft",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+    "src"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zaynelovecraft/next-vitals-guard.git"
+  },
+  "homepage": "https://www.zaynelovecraft.com/articles/generative-engine-optimization-geo-audit-nextjs-cwv",
+  "bugs": {
+    "url": "https://github.com/zaynelovecraft/next-vitals-guard/issues"
+  }
 }
